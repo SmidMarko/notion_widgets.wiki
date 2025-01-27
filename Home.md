@@ -1,5 +1,5 @@
 # General Intelligent Agent Training Platform
-[GenIATraP overview]
+[GenIATraP Overview](https://github.com/SmidMarko/notion_widgets/wiki/GenIATraP-overview)
 
 # Features
 
